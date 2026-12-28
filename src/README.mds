@@ -1,41 +1,84 @@
-doc "Awesome Name" {
+doc "Awesome Dribbble" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome tools, tips, profiles, and resources for designers using Dribbble.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Dribbble is a popular platform for designers to showcase their work, discover inspiration, and connect with other creatives. This list includes must-follow designers, helpful tools, and learning resources tailored for the Dribbble community.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Dribbble Homepage](https://dribbble.com) – Official website and design showcase platform.
+    | - [Dribbble Blog](https://dribbble.com/stories) – Insights, interviews, and tips from the design community.
+    | - [Dribbble Playbook](https://dribbble.com/resources/playbook) – Dribbble’s official guide to using the platform effectively.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Dribbble Profiles to Follow" {
+    | > Influential designers and studios with standout portfolios:
+    |
+    | - [Dann Petty](https://dribbble.com/dannpetty) – Web and adventure-focused designer.
+    | - [Charco Design](https://dribbble.com/charco) – Unique illustrations and branding.
+    | - [Ramotion](https://dribbble.com/ramotion) – Design agency known for sleek UI/UX.
+    | - [Cuberto](https://dribbble.com/cuberto) – Product design and mobile animations.
+    | - [Gal Shir](https://dribbble.com/galshir) – Digital art and animations.
+    | - [Eddie Lobanovskiy](https://dribbble.com/logancee) – Clean interfaces and branding.
+  }
+
+  section "Design Inspiration" {
+    | - [UI Movement](https://uimovement.com/) – Curated UI shots, often sourced from Dribbble.
+    | - [Lapa Ninja](https://www.lapa.ninja/) – Gallery of landing pages and design inspiration.
+    | - [Mobbin](https://mobbin.com/) – iOS and web design inspiration from real products.
+    | - [Collect UI](http://collectui.com/) – Daily inspiration for UI designers from Dribbble.
+  }
+
+  section "Dribbble Marketing & Growth" {
+    | - [How to Get More Views on Dribbble](https://www.invisionapp.com/inside-design/get-noticed-on-dribbble/) – Strategies to grow your audience.
+    | - [Use Tags Effectively](https://dribbble.com/resources/playbook#tags) – Tips on tagging your shots to improve discoverability.
+    | - [Time Your Shots](https://uxdesign.cc/the-perfect-time-to-post-on-dribbble-4166ebd6cdb5) – A guide on when to post for maximum exposure.
+  }
+
+  section "Dribbble Tools & Widgets" {
+    | - [Shots by Dribbble](https://shotsbydribbble.com/) – Embed your shots as a gallery on your website.
+    | - [Dribbble Embed](https://github.com/tholman/dribbble-embed) – JavaScript snippet for displaying your latest shots.
+    | - [Dribbble Feed API (Unofficial)](https://github.com/Carlgo11/DribbbleAPI) – Fetch your Dribbble shots for custom uses.
+  }
+
+  section "Portfolio Builders" {
+    | - [Semplice](https://www.semplice.com/) – WordPress portfolio builder used by many Dribbble designers.
+    | - [Framer](https://www.framer.com/) – Interactive design and portfolio prototyping.
+    | - [Notion + Super](https://super.so/) – Use Notion to build lightweight portfolios.
+    | - [Webflow](https://webflow.com/) – No-code responsive portfolio creation.
+    | - [Adobe Portfolio](https://portfolio.adobe.com/) – Free with Adobe CC plans.
+  }
+
+  section "Learning & Tutorials" {
+    | - [Dribbble Learn](https://dribbble.com/learn) – Free and paid design classes by top designers.
+    | - [DesignCourse](https://www.youtube.com/@DesignCourse) – YouTube channel focused on UI/UX and Dribbble-worthy designs.
+    | - [Figma Crash Courses](https://www.youtube.com/c/Figma) – Official tutorials from Figma for modern design tools.
+    | - [Sketch Together](https://sketchtogether.com/) – Video tutorials for Dribbble-friendly design workflows.
+  }
+
+  section "Design Communities" {
+    | - [Designer Hangout](https://www.designerhangout.co/) – UX and product design Slack group.
+    | - [Design Buddies](https://designbuddies.community/) – Friendly design community with mentorship and events.
+    | - [r/web_design](https://www.reddit.com/r/web_design/) – Reddit community for UI/UX and Dribbble inspiration.
+    | - [r/userexperience](https://www.reddit.com/r/userexperience/) – UX-focused discussions and feedback.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Design](https://github.com/brandonhimpfen/awesome-design)** – General design tools and practices.
+    | - **[Awesome UI Components](https://github.com/brandonhimpfen/awesome-ui-components)** – UI elements and toolkits.
+    | - **[Awesome Figma](https://github.com/brandonhimpfen/awesome-figma)** – Resources for Figma.
+    | - **[Awesome UX](https://github.com/brandonhimpfen/awesome-ux)** – UX principles, tools, and resources.
   }
 
   section "Contribute" {
@@ -45,17 +88,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
